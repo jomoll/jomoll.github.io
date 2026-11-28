@@ -30,6 +30,6 @@ I am also an organizer of the <a href="https://sites.google.com/view/mediqa2027/
 ## bio
 Prior to beginning his PhD, Johannes spent six months as a research assistant at the <a href="https://aimi.stanford.edu/">Artificial Intelligence in Medicine & Imaging (AIMI)</a> center at Stanford University, where he was supervised by <a href="https://curtlanglotz.com">Curtis Langlotz</a> and <a href="https://aimi.stanford.edu/people/jean-benoit-delbrouck-0">Jean-Benoit Delbrouck</a>.
 
-His research focuses on clinical NLP and trustworthy AI agents for medicine, with publications in npj Precision Oncology and EMNLP. He works closely with radiologists and oncologists at TUM, as well as researchers at Microsoft and the University of Washington. At EMNLP 2026, he gave a talk on Trustworthy Language Model Agents in Medical Applications.
+His research focuses on clinical NLP and trustworthy AI agents for medicine, with publications in npj Precision Oncology and EMNLP. He works closely with radiologists and oncologists at TUM, as well as researchers at Microsoft, the University of Washington, and Stanford University. At EMNLP 2026, he gave a talk on Trustworthy Language Model Agents in Medical Applications.
 
 <div style="margin-top: 40px;"></div>
